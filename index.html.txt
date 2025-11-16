@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habina Essence</title>
+  <meta name="description" content="Habina Essence — Vente de parfums et senteurs." />
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav-wrapper">
+      <div class="logo">Habina Essence</div>
+      <nav class="nav">
+        <a href="#home">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#products">Produits</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <h1>Habina Essence</h1>
+      <p>Parce que chaque senteur révèle une histoire.</p>
+      <div class="hero-images">
+        <img src="https://images.unsplash.com/photo-1611931962105-2bc72bff835d" alt="Parfum 1">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348" alt="Parfum 2">
+        <img src="https://images.unsplash.com/photo-1617802691051-94e9f8b9a94a" alt="Parfum 3">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>À propos</h2>
+      <p>
+        Habina Essence est une boutique spécialisée dans les parfums et les senteurs raffinées.  
+        Chaque fragrance est choisie avec soin pour offrir élégance, douceur et tenue longue durée.
+      </p>
+    </div>
+  </section>
+
+  <section id="products" class="section alt">
+    <div class="container">
+      <h2>Nos Produits</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1615751072497-d92114e73694" alt="Parfum Musc">
+          <h3>Musc Doux</h3>
+          <p>Un musc délicat et envoûtant, idéal pour un parfum de peau.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1a2" alt="Parfum Oud">
+          <h3>Oud Royal</h3>
+          <p>Fragrance orientale intense au caractère affirmé.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1607852739377-30ec74f8b3c8" alt="Senteur Maison">
+          <h3>Senteurs Maison</h3>
+          <p>Brumes, sprays et ambiances parfumées pour votre intérieur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Envoyez-nous un message pour toute commande ou information.</p>
+
+      <form id="contactForm" class="contact-form">
+        <label>Nom :
+          <input type="text" id="name" required>
+        </label>
+
+        <label>Email :
+          <input type="email" id="email" required>
+        </label>
+
+        <label>Message :
+          <textarea id="message" rows="5" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Envoyer</button>
+
+        <p id="formStatus" class="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="year"></span> Habina Essence — Tous droits réservés.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

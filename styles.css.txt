@@ -1,0 +1,137 @@
+:root {
+  --rose: #ff8fb1;
+  --rose-light: #ffd6e2;
+  --text: #333;
+  --bg: #fff;
+  --radius: 12px;
+  --shadow: 0 6px 18px rgba(0,0,0,0.08);
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* header */
+.header {
+  background: var(--rose-light);
+  padding: 15px 0;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--rose);
+}
+.nav {
+  display: flex;
+  gap: 12px;
+}
+.nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* hero */
+.hero {
+  padding: 60px 0;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.4rem;
+  color: var(--rose);
+}
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+.hero-images {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.hero-images img {
+  width: 30%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* sections */
+.section {
+  padding: 50px 0;
+}
+.section.alt {
+  background: var(--rose-light);
+}
+h2 {
+  color: var(--rose);
+  margin-top: 0;
+}
+
+/* products */
+.grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+.card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  padding-bottom: 16px;
+}
+.card img {
+  width: 100%;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.card h3 {
+  margin: 12px 0 6px;
+}
+
+/* contact */
+.contact-form {
+  display: grid;
+  gap: 12px;
+  max-width: 600px;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+}
+.btn {
+  background: var(--rose);
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.status {
+  margin-top: 8px;
+  color: #666;
+}
+
+/* footer */
+.footer {
+  text-align: center;
+  padding: 20px 0;
+  background: var(--rose-light);
+  margin-top: 20px;
+}
